@@ -1,0 +1,11 @@
+name: Idea
+description: Something Revenge Book should do, or do differently
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should the book do, and in which moment of the game would you want it?
+    validations:
+      required: true

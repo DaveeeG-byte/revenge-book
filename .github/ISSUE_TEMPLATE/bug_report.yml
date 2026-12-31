@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Revenge Book does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version of the addon
+      description: It stands in the addon list and on the first page of the book.
+      placeholder: "2.3.0"
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language of your game
+      placeholder: English, Deutsch, ...
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error text
+      description: If the game showed an error, paste it here.
+      render: text
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Other addons that touch the map or the chat, screenshots (please without the names of other players).
